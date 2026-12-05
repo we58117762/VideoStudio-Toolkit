@@ -1,5 +1,8 @@
 # VideoStudio-Toolkit
 
+> [!NOTE]
+> 本仓作为科技风与代码动效（`vibe-motion`）及声音源码的只读历史归档。导演、提示词与基础声音技能已并入 [VideoStudio 核心仓](https://github.com/we58117762/VideoStudio)。Windows 离线包与恢复脚本已移除，下文保留原有工作流供历史参考。
+
 VideoStudio 的制作工具仓库。包含导演与提示词技能、三个声音技能、Vibe Motion 动效技能合集、2D 和 3D 脚手架，以及字幕成片工作流。全部技能统一见 [SKILLS_INDEX.md](SKILLS_INDEX.md)。
 
 **AI 接入入口：**先读 [AGENTS.md](AGENTS.md)，按 [BOOTSTRAP.md](BOOTSTRAP.md) 恢复工具上下文，按需查 [SKILLS_INDEX.md](SKILLS_INDEX.md) 定位具体技能；具体视频的进度在对应项目仓库中。Gemini CLI 通过 [GEMINI.md](GEMINI.md) 使用同一份约定。
